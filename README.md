@@ -1,1 +1,1 @@
-# README
+you are really really really gay if you are reading this LOL🤣🫵 jk but fr though what the dog doin is a unblocked free games website where schools can’t block this website and even if they do i can still create another one probably called https://dogdoindevs.github.io/dog.hub or https://dogdoindevs.github.io/dog.secret
